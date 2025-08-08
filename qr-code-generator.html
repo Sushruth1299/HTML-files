@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>QR code generator</title>
+        <link rel="stylesheet" href="qr-code-generator.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    </head>
+    <body>
+        <div class="header">
+            <div class="box">
+                <h1>QR code generator</h1>
+                <hr>
+                <div class="qrcode"></div>
+                <input type="text" placeholder="Enter a URL" onchange="generateQr()">
+            </div>
+        </div>
+    </body>
+    <script src="qr-code-generator.js"></script>
+</html>

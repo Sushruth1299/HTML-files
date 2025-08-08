@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Hairline&display=swap');
+:root {
+  /* Font variable */
+  --main-font: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  
+  /* Base Colours */
+  --body-background: #3f3f3f;
+  --body-text-colour: #FFFFFF;
+  --nav-bar: #000000;
+
+  --70s-body: #7a5137;
+  --70s-text-colour: #ffecb4;
+  --70s-nav-bar: #00FF00;
+  --80s-body: #2bd1fc;
+  --80s-text-colour: #f3ea5f;
+  --80s-nav-bar: #ff48c4;
+  --90s-body: #0000FF;
+  --90s-text-colour: #FFFF00;
+  --90s-nav-bar: #FF0000;
+  --slot1-seventies: #75c8ae;
+  --slot1-eighties: #c04df9;
+  --slot1-nineties: #e10086;
+  --slot2-seventies: #f4a127;
+  --slot2-eighties: #ff3f3f;
+  --slot2-nineties: #fdfb76;
+  --slot3-seventies: #ffecb4;
+  --slot3-eighties: #f3ea5f;
+  --slot3-nineties: #90dcff;
+
+}
+
+/* Theme-specific navigation bar colors */
+nav.seventies {
+  background-color: var(--70s-nav-bar) !important;
+}
+
+nav.eighties {
+  background-color: var(--80s-nav-bar) !important;
+}
+
+nav.nineties {
+  background-color: var(--90s-nav-bar) !important;
+}
+
+/* 70s Theme */
+body.seventies {
+  background-color: var(--70s-body) !important;
+  color: var(--70s-text-colour) !important;
+}
+
+#slot-1.seventies {
+  background-color: var(--slot1-seventies) !important;
+}
+
+#slot-2.seventies {
+  background-color: var(--slot2-seventies) !important;
+}
+
+#slot-3.seventies {
+  background-color: var(--slot3-seventies) !important;
+}
+
+/* 80s Theme */
+body.eighties {
+  background-color: var(--80s-body) !important;
+  color: var(--80s-text-colour) !important;
+}
+
+#slot-1.eighties {
+  background-color: var(--slot1-eighties) !important;
+}
+
+#slot-2.eighties {
+  background-color: var(--slot2-eighties) !important;
+}
+
+#slot-3.eighties {
+  background-color: var(--slot3-eighties) !important;
+}
+
+/* 90s Theme */
+body.nineties {
+  background-color: var(--90s-body) !important;
+  color: var(--90s-text-colour) !important;
+}
+
+#slot-1.nineties {
+  background-color: var(--slot1-nineties) !important;
+}
+
+#slot-2.nineties {
+  background-color: var(--slot2-nineties) !important;
+}
+
+#slot-3.nineties {
+  background-color: var(--slot3-nineties) !important;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Price Range Slder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="slider-container">
+            <h2>Select Price Range</h2>
+            <div class="price-display">
+                <span id="min-price">$200</span>
+                <span id="max-price">$800</span>
+            </div>
+            <div class="slider-track">
+                <div class="range-fill"></div>
+                <input type="range" id="min-range" min="0" max="1000" value="200" step="10">
+                <input type="range" id="max-range" min="0" max="1000" value="800" step="10">
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

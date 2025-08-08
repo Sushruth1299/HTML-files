@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Lists</title>
+        <link rel="stylesheet" href="interactive.css">
+    </head>
+    <body>
+        <h2>Interactive lists</h2>
+        <ul id="lists">
+            <li>Interactive element 1</li>
+            <li>Interactive element 2</li>
+            <li>Interactive element 3</li>
+            <li>Interactive element 4</li>
+        </ul>
+        <script>
+            let ul = document.querySelector('#lists');
+            let active = false;
+
+            ul.addEventListener('click', (a) => {
+                if(a.target.tagName === "LI") {
+                    a.target.style.color = 'blue';
+                    active = true;
+                }
+            });
+        </script>
+    </body>
+</html>

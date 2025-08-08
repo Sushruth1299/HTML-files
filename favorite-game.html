@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Favorite Video Game</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="colors.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee+Hairline&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav style="background-color: var(--nav-bar);">
+                <div>
+                    <button style="font-family: var(--main-font);"class="dropdown" onclick="openDropdown()"><strong>Game Options</strong> &#9207;</button>
+                    <div id="dropdown-options">
+                        <button onclick="option1()">Minecraft</button>
+                        <button onclick="option2()">Roblox</button>
+                        <button onclick="option3()">Super Mario</button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="instruction">
+                <h1>Select a video game! 🎮</h1>
+            </section>
+
+            <section id="content-holder">
+                <h1 id="title">Title</h1>
+                <div id="slot-1" class="content" onclick="option1()"    5></div>
+                <div id="slot-2" class="content" onclick="option2()"></div>
+                <div id="slot-3" class="content" onclick="option3()"></div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

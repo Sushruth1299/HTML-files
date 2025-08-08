@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>HTML5 Editor</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+
+            button {
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                width: 200px;
+                height: 30px;
+                border-radius: 30px;
+                background-color: blue;
+            }
+
+            h1 {
+                color: #009900;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="hello">Hello, HTML5</h1>
+        <button class="opener">Click Me</button>
+    </body>
+    <script>
+        const hello = document.querySelector(".hello");
+        const opener = document.querySelector(".opener");
+
+        function open() {
+            return "Button Pressed!";
+        }
+
+        opener.addEventListener('click', () => {
+            hello.innerHTML = open();
+        })
+
+    </script>
+</html>

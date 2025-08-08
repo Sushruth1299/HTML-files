@@ -1,0 +1,48 @@
+body {
+    background-color: #000000;
+    font-family: "Orbitron", sans-serif;
+    color: #ffffff;
+}
+
+header {
+    background: linear-gradient(to right, #000000, #555555);
+}
+
+/* Center the dropdown container */
+nav > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.dropdown-content {
+    text-align: center;
+    width: 190px;
+    border: 1px solid #00ff00;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dropdown-content button{
+    font-family: "Orbitron", sans-serif;
+    display: block;
+    padding: 9px;
+    width: 100%;
+    border: 1px solid #00ff00;
+}
+
+.dropdown-button {
+    font-family: "Orbitron", sans-serif;
+    background-color: #00FF00;
+    border: none;
+    padding: 8px;
+    width: 191.5px;
+    cursor: pointer;;
+}
+
+.hide {
+    display: none;
+}
