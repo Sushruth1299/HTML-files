@@ -1,24 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Price Range Slder</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div class="slider-container">
-            <h2>Select Price Range</h2>
-            <div class="price-display">
-                <span id="min-price">$200</span>
-                <span id="max-price">$800</span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Digital - Modern Web Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <div class="logo-shape"></div>
+                    <div class="logo-dot"></div>
+                </div>
+                <span class="logo-text">Nexus</span>
             </div>
-            <div class="slider-track">
-                <div class="range-fill"></div>
-                <input type="range" id="min-range" min="0" max="1000" value="200" step="10">
-                <input type="range" id="max-range" min="0" max="1000" value="800" step="10">
-            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
         </div>
-        <script src="script.js"></script>
-    </body>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Welcome to Nexus Digital</h1>
+                    <p class="hero-subtitle">Connecting ideas with innovation through cutting-edge web solutions</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">Get Started</button>
+                        <button class="btn btn-secondary">Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-cards">
+                        <div class="card card-1"></div>
+                        <div class="card card-2"></div>
+                        <div class="card card-3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose Nexus?</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Fast Performance</h3>
+                        <p>Lightning-fast loading times and optimized user experience</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">💡</div>
+                        <h3>Innovative Design</h3>
+                        <p>Modern, clean designs that capture attention and drive engagement</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔧</div>
+                        <h3>Custom Solutions</h3>
+                        <p>Tailored solutions built specifically for your unique needs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Nexus Digital. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
 </html>
